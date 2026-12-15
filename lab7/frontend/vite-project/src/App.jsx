@@ -6,6 +6,7 @@ const b1 = {
   rating: 5.0,
 };
 
+
 function Book() {
   return (
     <div>
